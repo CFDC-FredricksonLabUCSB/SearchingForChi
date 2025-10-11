@@ -1,1 +1,3 @@
 Boundary-NLR/chi_out.dat
+./**/__pycache__/
+*.pyc
